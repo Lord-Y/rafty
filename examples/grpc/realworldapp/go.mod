@@ -1,6 +1,6 @@
 module realworldapp
 
-go 1.26.0
+go 1.27.5
 
 require (
 	github.com/Lord-Y/rafty v0.0.0-20250923135512-bb54b74243a2
